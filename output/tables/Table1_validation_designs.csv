@@ -1,0 +1,10 @@
+﻿Design,Held-out unit,Validation scale vs deployment,Taiwan test n,Taiwan R2,Taiwan MAPE (%),Unit-mean R2,Failing units,California R2,California MAPE (%),California unit-mean R2,California failing
+Random five-fold,transaction,finer,44344,0.876,13.0,,,0.774,18.4,,
+Location-grouped five-fold,location (building/address),finer,44344,0.847,14.1,,,,,,
+Spatial-block five-fold (0.01° ≈ 1 km),≈1-km block,finer,44344,0.787,16.4,,,0.736,20.3,,
+Temporal holdout (final 20%),future period,finer (space),44344,0.784,16.8,,,,,,
+Temporal holdout (from May 2024),future period,finer (space),22616,0.837,15.8,,,,,,
+Rolling origin (yearly 2018–2026),future year,finer (space),44344,0.83,15.0,,,,,,
+Leave-one-city-out (11 folds),city / county,coarser,44344,-0.241,34.6,,,,,,
+Leave-one-station-area-out (LOSAO),station area,matched,44344,-0.186,33.0,-0.721,10/17,-0.269,37.5,-0.699,16/29
+LOSAO + future period,station area,matched,44349,-0.643,39.2,-1.767,12/17,,,,

@@ -1,0 +1,23 @@
+﻿k,method,mean_MAPE,lo,hi,mean_abs_bias
+10,EB shrinkage,22.97,19.99,26.43,10.12
+10,Level shift,23.22,20.11,26.84,10.86
+10,Local mean,28.16,24.75,31.97,12.84
+10,Multiplicative,27.08,24.19,30.37,13.11
+10,Weighted retraining,20.51,18.23,22.85,8.33
+30,EB shrinkage,22.09,19.44,24.85,8.07
+30,GPBoost,34.17,29.4,40.64,11.56
+30,Level shift,22.14,19.47,24.93,8.25
+30,Local mean,27.18,24.38,30.15,9.12
+30,Multiplicative,25.26,22.66,27.96,7.53
+30,Weighted retraining,19.95,17.61,22.4,8.32
+100,EB shrinkage,22.03,19.65,24.45,7.54
+100,Level shift,22.04,19.65,24.47,7.6
+100,Local mean,26.74,24.38,29.11,7.43
+100,Multiplicative,25.54,23.22,27.76,7.69
+100,Weighted retraining,19.17,17.31,21.13,7.63
+300,EB shrinkage,21.92,19.6,24.3,7.29
+300,Level shift,21.93,19.6,24.31,7.31
+300,Local mean,27.22,24.81,29.59,8.52
+300,Multiplicative,25.19,22.89,27.37,7.28
+300,Weighted retraining,18.45,16.94,20.06,7.38
+0,Uncalibrated,37.12,27.81,46.87,32.01

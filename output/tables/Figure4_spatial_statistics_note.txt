@@ -1,0 +1,1 @@
+Global Moran's I of the unit-level bias b_g with row-standardised kNN weights and 9,999 permutations (p_sim = pseudo p-value); Taiwan hubs in EPSG:3826, California county centroids in EPSG:3310.

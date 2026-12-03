@@ -1,0 +1,1 @@
+Per-unit decomposition of leave-one-group-out relative error, Eq. (1). bias = b_g (%), sd_within = SD of u_ig (%), level_share = b_g^2 / mean(e^2) (%), MAE_red = MAE reduction after subtracting the unit mean residual (%), rho = within-unit Spearman correlation. Failure: R2 <= 0 or MAPE >= overall-mean benchmark.

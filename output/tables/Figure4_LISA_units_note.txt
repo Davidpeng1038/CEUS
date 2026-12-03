@@ -1,0 +1,1 @@
+Local Moran's I (k = 4). Quadrant refers to b_g: Low = negative bias (under-estimation).

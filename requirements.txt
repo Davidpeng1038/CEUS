@@ -1,0 +1,13 @@
+pandas>=3.0.5
+numpy>=2.5.3
+scipy>=1.18.1
+scikit-learn>=1.9.1
+matplotlib>=3.11.2
+lightgbm>=4.7.0
+gpboost>=1.8.0
+esda>=2.10.0
+libpysal>=4.15.1
+geopandas>=1.2.1
+shapely>=2.2.0
+openpyxl>=3.1.5
+adjustText>=1.0

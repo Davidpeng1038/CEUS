@@ -1,0 +1,47 @@
+﻿case,unit,bias,Ii,p_sim,quadrant,significant (p<.05)
+Taiwan,Taipei,-73.191,1.2769,0.0132,Low–Low,True
+Taiwan,Nangang,-71.039,1.2573,0.0141,Low–Low,True
+Taiwan,Banqiao,-50.53,0.9903,0.0105,Low–Low,True
+Taiwan,Taichung,-7.441,0.0213,0.1114,High–High,False
+Taiwan,Zuoying,-20.43,-0.3005,0.0089,Low–High,True
+Taiwan,Hsinchu,-34.46,0.1711,0.2656,Low–Low,False
+Taiwan,Miaoli,4.156,-0.1364,0.2127,High–Low,False
+Taiwan,Tainan,7.967,0.3583,0.0263,High–High,True
+Taiwan,Songshan,-28.213,0.5337,0.0067,Low–Low,True
+Taiwan,Songzhu,-26.262,-0.3044,0.0791,Low–High,False
+Taiwan,Kaohsiung,61.473,0.8388,0.0726,High–High,False
+Taiwan,Gangshan,33.349,0.7102,0.0504,High–High,False
+Taiwan,Yingge,-0.395,-0.2131,0.0172,High–Low,True
+Taiwan,Taoyuan,-27.574,0.3976,0.0304,Low–Low,True
+Taiwan,Changhua,39.523,0.3638,0.1997,High–High,False
+Taiwan,Yunlin,29.213,0.3547,0.1696,High–High,False
+Taiwan,Chiayi,12.007,0.53,0.0095,High–High,True
+California,Alameda,-34.123,0.4876,0.0067,Low–Low,True
+California,Butte,2.919,0.4639,0.1799,High–High,False
+California,Contra Costa,-28.64,0.0779,0.257,Low–Low,False
+California,Fresno,12.476,0.7709,0.1271,High–High,False
+California,Humboldt,14.843,0.2495,0.3217,High–High,False
+California,Kern,18.567,-0.3685,0.4035,High–Low,False
+California,Los Angeles,-48.563,-0.0219,0.4941,Low–High,False
+California,Marin,-45.537,0.5654,0.1025,Low–Low,False
+California,Merced,-3.725,0.297,0.2209,High–High,False
+California,Monterey,-40.277,0.3659,0.1528,Low–Low,False
+California,Orange,-36.181,0.2496,0.183,Low–Low,False
+California,Placer,-25.921,-0.0649,0.1244,Low–High,False
+California,Riverside,-16.601,-0.1052,0.258,High–Low,False
+California,Sacramento,-18.052,0.0259,0.3958,High–High,False
+California,San Bernardino,-9.387,-0.2699,0.2105,High–Low,False
+California,San Diego,-29.315,0.0535,0.3459,Low–Low,False
+California,San Francisco,-58.244,1.1818,0.0265,Low–Low,True
+California,San Joaquin,-13.029,-0.0412,0.4599,High–Low,False
+California,San Luis Obispo,-40.992,0.0221,0.469,Low–Low,False
+California,San Mateo,-50.42,1.2544,0.0039,Low–Low,True
+California,Santa Barbara,-37.677,0.1042,0.3678,Low–Low,False
+California,Santa Clara,-43.418,0.6078,0.0634,Low–Low,False
+California,Santa Cruz,-46.977,1.137,0.0027,Low–Low,True
+California,Shasta,1.007,0.582,0.1165,High–High,False
+California,Solano,-16.442,-0.0015,0.4772,High–Low,False
+California,Sonoma,-39.235,0.4567,0.0756,Low–Low,False
+California,Stanislaus,-20.306,-0.0014,0.4863,High–Low,False
+California,Tulare,12.335,0.8708,0.0958,High–High,False
+California,Ventura,-36.465,0.0709,0.3991,Low–Low,False

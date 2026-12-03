@@ -1,0 +1,18 @@
+﻿statistic,value
+mean R2,-0.721
+median R2,-0.079
+mean MAPE,35.338
+failing,10.0
+mean MAE,47644.327
+mean MAE cal,21837.537
+pooled MAE reduction %,54.166
+mean per-area MAE reduction %,35.499
+mean rho,0.73
+"r(probe, post)",0.993
+AUROC |probe|,0.943
+AUROC 100-AOA,0.829
+AUROC adv AUC,0.186
+"mean drift (post - probe), pp",-8.053
+"Pearson r(bias, log mean price)",-0.785
+"Spearman rho(bias, log mean price)",-0.855
+MAE reduction 95% CI,"[25.0, 45.9]"

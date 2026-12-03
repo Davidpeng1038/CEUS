@@ -1,0 +1,17 @@
+﻿case,k,I,EI,z,p_sim,statistic,value,p
+Taiwan,3.0,0.4802,-0.0625,3.1588,0.0044,Global Moran's I (kNN),,
+Taiwan,4.0,0.4281,-0.0625,3.417,0.004,Global Moran's I (kNN),,
+Taiwan,5.0,0.4411,-0.0625,4.1687,0.0025,Global Moran's I (kNN),,
+California,3.0,0.4123,-0.0357,3.4339,0.0014,Global Moran's I (kNN),,
+California,4.0,0.3221,-0.0357,3.2315,0.0038,Global Moran's I (kNN),,
+California,5.0,0.2499,-0.0357,2.9875,0.0072,Global Moran's I (kNN),,
+Taiwan,,,,,,"Pearson r(b_g, log mean unit price)",-0.7855,0.0002
+Taiwan,,,,,,"Spearman rho(b_g, log mean unit price)",-0.8554,0.0
+Taiwan,,,,,,slope: pp change in b_g per doubling of price,-37.2865,
+Taiwan,,,,,,"mean b_g, North region",-40.7717,
+Taiwan,,,,,,"mean b_g, Central region",7.8378,
+Taiwan,,,,,,"mean b_g, South region",18.8732,
+California,,,,,,"Spearman rho(b_g, log mean house value)",-0.9488,0.0
+California,,,,,,mean b_g coastal/Bay Area (n=17),-36.3331,
+California,,,,,,mean b_g inland (n=12),-4.9764,
+California,,,,,,Mann–Whitney U coastal vs inland,15.0,0.0001

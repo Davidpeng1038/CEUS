@@ -1,0 +1,19 @@
+﻿Station area,Hub type,n,LOSAO R2,MAPE (%),Benchmark MAPE0 (%),Bias b_g (%),> train P99 (%),MAE reduction (%),Spearman rho,AOA (%),Adv. AUC,Probe bias k=30 (%),Post-split bias (%),Failure,Gate flag
+Taipei,Co-constructed,4330,-5.25,73.7,62.3,-73.2,47.1,69.5,0.42,92.0,0.969,-69.3,-71.2,Yes,Calibrate
+Nangang,Co-constructed,5450,-5.82,71.4,52.1,-71.0,4.0,73.2,0.67,92.9,0.988,-69.9,-71.5,Yes,Calibrate
+Banqiao,Co-constructed,27964,-2.22,54.1,40.7,-50.5,0.2,59.6,0.52,94.6,0.963,-50.9,-56.6,Yes,Calibrate
+Hsinchu,Interchange,29802,-0.43,35.7,36.9,-34.5,0.0,42.8,0.76,97.0,0.964,-42.5,-50.4,Yes,Calibrate
+Miaoli,Interchange,623,0.58,13.2,73.1,4.2,0.0,1.7,0.81,98.4,0.997,0.7,-14.7,No,—
+Taichung,Co-constructed,12138,0.52,15.6,53.8,-7.4,0.0,14.9,0.79,99.1,0.993,2.7,-6.4,No,—
+Tainan,Interchange,4725,0.76,13.6,46.2,8.0,0.0,8.9,0.91,99.6,0.999,-6.7,-15.2,No,—
+Zuoying,Co-constructed,20120,0.23,25.1,63.7,-20.4,0.0,36.0,0.81,98.3,0.974,-24.3,-25.6,No,Calibrate
+Songshan,TRA-metro,2505,-0.48,35.9,61.4,-28.2,37.2,33.9,0.69,83.6,0.984,-72.7,-69.9,Yes,Calibrate
+Songzhu,TRA-metro,46343,-0.08,27.8,47.2,-26.3,0.0,40.3,0.77,98.5,0.95,-34.7,-35.2,Yes,Calibrate
+Kaohsiung,TRA-metro,16485,-1.2,61.9,59.9,61.5,0.0,62.6,0.76,95.2,0.98,57.5,40.1,Yes,Calibrate
+Gangshan,TRA-metro,2416,0.38,34.9,105.3,33.3,0.0,45.9,0.85,96.1,0.995,34.6,15.3,No,Calibrate
+Yingge,TRA-only,7156,0.6,13.4,42.7,-0.4,0.0,1.1,0.74,98.6,0.993,3.5,-1.0,No,—
+Taoyuan,THSR-metro,38597,-0.07,29.7,47.7,-27.6,0.0,39.9,0.82,79.1,0.985,-26.8,-30.2,Yes,Calibrate
+Changhua,THSR-only,860,-0.13,43.6,160.6,39.5,0.0,32.9,0.62,52.8,0.998,30.1,20.0,Yes,Calibrate
+Yunlin,THSR-only,901,-0.19,31.1,109.4,29.2,0.0,36.4,0.71,96.4,0.997,21.8,3.1,Yes,Calibrate
+Chiayi,THSR-only,1303,0.54,20.1,79.6,12.0,0.0,3.9,0.76,90.2,0.999,-3.4,-17.9,No,—
+Mean (17 areas),,221718,-0.72,35.3,67.2,-8.9,5.2,35.5,0.73,91.9,0.984,-14.7,-22.8,10/17,12/17
