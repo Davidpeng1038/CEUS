@@ -1,0 +1,22 @@
+{
+  "title": "Deployment-matched validation (DMV): code, data, figures and tables",
+  "upload_type": "software",
+  "description": "Replication package for the deployment-matched validation (DMV) study: input data, analysis code (one script per paper section), and the generated figures and tables. Run code/run_all.py to reproduce all outputs.",
+  "creators": [
+    {
+      "name": "Peng, Shih-Che",
+      "affiliation": "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan",
+      "orcid": "0009-0003-9048-0959"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "deployment-matched validation",
+    "transfer error",
+    "housing price",
+    "few-shot calibration",
+    "spatial analysis",
+    "LightGBM"
+  ]
+}
