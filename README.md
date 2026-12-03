@@ -1,5 +1,7 @@
 # Deployment-matched validation (DMV): code, figures and tables, in section order
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24765400.svg)](https://doi.org/10.5281/zenodo.24765400)
+
 ```
 data/              Input CSVs (+ ca_counties.geojson, taiwan_outline.geojson for county matching and maps)
 code/              common.py, logo_runs.py, 01_... 08_ (one script per section), run_all.py
@@ -30,3 +32,7 @@ Windows paths work as-is (pathlib).
 Settings follow the supplement's Table E1: LightGBM 300 trees, learning rate 0.1, 31 leaves;
 split date 2023-05-26; tau = 20%, c = 0.75, k_min = 30, a_min = 90%, r_max = 20%, w = 10, m = 10.
 The MRT/THSR/TRA ridership files only produce a descriptive table (S2c); the paper's F0 does not use ridership.
+
+## Citation
+
+Peng, S.-C. (2026). *Deployment-matched validation (DMV): code, data, figures and tables* [Software]. Zenodo. https://doi.org/10.5281/zenodo.24765400
